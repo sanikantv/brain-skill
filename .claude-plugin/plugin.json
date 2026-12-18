@@ -1,0 +1,10 @@
+{
+  "name": "agent-brain",
+  "version": "0.1.0",
+  "description": "Give any AI agent a memory, reusable skills, evals and your taste, as plain files you own.",
+  "author": { "name": "Sanikant", "url": "https://sanikant.dev" },
+  "homepage": "https://github.com/sanikantv/brain-skill",
+  "repository": "https://github.com/sanikantv/brain-skill",
+  "license": "MIT",
+  "keywords": ["agent-skill", "agent-memory", "agents-md", "claude-code", "codex", "context-engineering", "evals", "ai-agents"]
+}

@@ -1,0 +1,28 @@
+# --- AI tooling (never push these). Anchored to the root so the AGENTS.md template ships. ---
+/.claude/
+/CLAUDE.md
+/CLAUDE.local.md
+/.cursor/
+/.cursorrules
+/.codex/
+/.agents/
+/AGENTS.md
+
+# --- Your own brain, if you make one in here ---
+/brain/
+
+# --- Secrets ---
+.env
+.env.*
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+
+# --- Eval reports ---
+/evals/results/
+
+# --- OS ---
+.DS_Store
+Thumbs.db

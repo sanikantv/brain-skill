@@ -1,0 +1,19 @@
+{
+  "name": "brain-skill",
+  "owner": { "name": "Sanikant" },
+  "metadata": {
+    "description": "Memory, skills, evals and taste for AI agents, as plain files",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-brain",
+      "source": "./",
+      "description": "Give any AI agent a memory, reusable skills, evals and your taste, as plain files you own.",
+      "version": "0.1.0",
+      "author": { "name": "Sanikant" },
+      "category": "productivity",
+      "keywords": ["agent-skill", "agent-memory", "agents-md", "claude-code", "codex", "context-engineering", "evals", "ai-agents"]
+    }
+  ]
+}

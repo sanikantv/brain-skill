@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Made-up password that the audit test case has to find"
+paths = ['''evals/audit-messy-brain/files/brain/projects/website\.md''']

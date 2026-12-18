@@ -1,0 +1,7 @@
+Subject: Friday
+
+Hi both,
+
+Short one. We shipped shared lists, we did not ship reminders. Reminders slip to next week because I underestimated time zones.
+
+Rita
